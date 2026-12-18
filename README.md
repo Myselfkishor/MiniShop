@@ -64,6 +64,7 @@ MiniShop/
 └── README.md
 ```
 
+
 ## Installation and Setup
 
 ### 1. Clone the repository
@@ -153,6 +154,28 @@ Frontend runs at:
 - Product search and filtering
 - Product reviews and ratings
 - Admin product management improvements
+
+
+## Screenshots
+
+### Home / Products Page
+![Home Page](screenshots/home.png)
+
+### Product Details Page
+![Product Details](screenshots/product-detail.png)
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Register Page
+![Register](screenshots/register.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+### Checkout Page
+![Checkout](screenshots/checkout.png)
+
 
 ## Author
 
